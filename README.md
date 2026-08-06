@@ -1,14 +1,17 @@
-<img width="2560" height="1600" alt="mohdayaanansari github io_Quiz-Application_(Nest Hub Max)" src="https://github.com/user-attachments/assets/e5b714cf-f58f-4d50-be03-539b4ec51a81" />
-<img width="2560" height="1600" alt="mohdayaanansari github io_Quiz-Application_(Nest Hub Max) (2)" src="https://github.com/user-attachments/assets/f6c50a33-356c-45e8-a585-4110a97f2375" />
-<img width="2560" height="1600" alt="mohdayaanansari github io_Quiz-Application_(Nest Hub Max) (3)" src="https://github.com/user-attachments/assets/e4e4c15b-909f-4d35-b6e7-6ec6d2b11df2" />
-
-
 # 🎯 Quiz App
 
 An interactive **Quiz Application** built using **HTML, Tailwind CSS, and JavaScript**.  
 Fetches 10 random movie trivia questions from the Open Trivia Database (OpenTDB) API and delivers a clean, animated quiz experience with real-time scoring and instant feedback.
 
 ---
+
+
+<img width="2560" height="1600" alt="mohdayaanansari github io_Quiz-Application_(Nest Hub Max)" src="https://github.com/user-attachments/assets/e5b714cf-f58f-4d50-be03-539b4ec51a81" />
+<img width="2560" height="1600" alt="mohdayaanansari github io_Quiz-Application_(Nest Hub Max) (2)" src="https://github.com/user-attachments/assets/f6c50a33-356c-45e8-a585-4110a97f2375" />
+<img width="2560" height="1600" alt="mohdayaanansari github io_Quiz-Application_(Nest Hub Max) (3)" src="https://github.com/user-attachments/assets/e4e4c15b-909f-4d35-b6e7-6ec6d2b11df2" />
+
+
+
 
 ## 🚀 Features
 
